@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Blog Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="blog">
+      <h1>My First Blog</h1>
+      <p>
+        This is a simple blog page created using HTML, CSS, and JavaScript.
+        Users can share their thoughts using the comment section below.
+      </p>
+    </div>
+
+    <div class="comment-box">
+      <h2>Leave a Comment</h2>
+      <input type="text" id="username" placeholder="Your Name">
+      <textarea id="commentText" placeholder="Write your comment..."></textarea>
+      <button onclick="addComment()">Post Comment</button>
+    </div>
+
+    <div id="commentsSection">
+      <h2>Comments</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
